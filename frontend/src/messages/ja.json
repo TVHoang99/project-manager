@@ -1,0 +1,170 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "create": "作成",
+    "search": "検索...",
+    "back": "戻る",
+    "yes": "はい",
+    "no": "いいえ",
+    "actions": "操作",
+    "viewAll": "すべて表示",
+    "noData": "データが見つかりません",
+    "confirm": "よろしいですか？"
+  },
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "projects": "プロジェクト",
+    "settings": "設定",
+    "admin": "管理",
+    "adminPanel": "管理パネル",
+    "manageUsers": "ユーザー管理",
+    "manageProjects": "プロジェクト管理"
+  },
+  "auth": {
+    "login": "ログイン",
+    "register": "新規登録",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "name": "名前",
+    "welcomeBack": "おかえりなさい",
+    "signInToAccount": "アカウントにサインイン",
+    "createAccount": "アカウント作成",
+    "getStarted": "Asana Cloneを始めましょう",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "hasAccount": "アカウントをお持ちですか？",
+    "signingIn": "サインイン中...",
+    "creatingAccount": "アカウント作成中..."
+  },
+  "dashboard": {
+    "welcome": "おかえりなさい、{name}さん！",
+    "whatsHappening": "プロジェクトの最新情報です",
+    "totalProjects": "プロジェクト合計",
+    "tasksInProgress": "進行中のタスク",
+    "completedTasks": "完了したタスク",
+    "overdueTasks": "期限超過タスク",
+    "recentProjects": "最近のプロジェクト",
+    "noProjects": "プロジェクトがまだありません",
+    "getStartedHint": "最初のプロジェクトを作成して始めましょう",
+    "createProject": "プロジェクト作成"
+  },
+  "projects": {
+    "title": "プロジェクト",
+    "newProject": "新規プロジェクト",
+    "createNew": "新しいプロジェクトを作成",
+    "addNewHint": "タスクを整理する新しいプロジェクトを追加",
+    "projectName": "プロジェクト名",
+    "description": "説明",
+    "color": "色",
+    "tasks": "タスク {count}件",
+    "members": "メンバー {count}人"
+  },
+  "task": {
+    "title": "タイトル",
+    "description": "説明",
+    "status": "ステータス",
+    "priority": "優先度",
+    "dueDate": "期限",
+    "assignee": "担当者",
+    "section": "セクション",
+    "subtasks": "サブタスク",
+    "tags": "タグ",
+    "comments": "コメント",
+    "addSubtask": "サブタスクを追加...",
+    "addTag": "タグを追加",
+    "writeComment": "コメントを書く...",
+    "overdue": "期限超過",
+    "unassigned": "未割当",
+    "details": "タスク詳細",
+    "attachments": "添付ファイル",
+    "uploadFiles": "ファイルをアップロード",
+    "uploading": "アップロード中...",
+    "addDescription": "説明を追加...",
+    "createNewTag": "新しいタグを作成",
+    "tagName": "タグ名",
+    "none": "なし",
+    "low": "低",
+    "medium": "中",
+    "high": "高",
+    "urgent": "緊急",
+    "overdueDays": "{days}日超過",
+    "fileSizeError": "ファイル「{name}」は最大サイズ10MBを超えています"
+  },
+  "status": {
+    "todo": "未着手",
+    "inProgress": "進行中",
+    "codeReview": "コードレビュー",
+    "testing": "テスト中",
+    "done": "完了",
+    "manageStatuses": "ステータス管理",
+    "addStatus": "ステータスを追加",
+    "statusName": "ステータス名"
+  },
+  "board": {
+    "addTask": "タスクを追加",
+    "addSection": "セクションを追加"
+  },
+  "admin": {
+    "panel": "管理パネル",
+    "manageHint": "ユーザー、プロジェクト、システム設定を管理",
+    "totalUsers": "ユーザー合計",
+    "activeUsers": "アクティブユーザー",
+    "totalProjects": "プロジェクト合計",
+    "totalTasks": "タスク合計",
+    "recentUsers": "最近のユーザー",
+    "quickActions": "クイックアクション",
+    "rolesPermissions": "ロールと権限",
+    "manageUsersHint": "ユーザーアカウントの表示、編集、管理",
+    "manageProjectsHint": "すべてのプロジェクトの表示と管理",
+    "rolesHint": "ユーザーロールとアクセス制御を管理",
+    "createUser": "新規ユーザー作成",
+    "addUserHint": "システムに新しいユーザーを追加"
+  },
+  "table": {
+    "user": "ユーザー",
+    "role": "ロール",
+    "status": "ステータス",
+    "projects": "プロジェクト",
+    "joined": "参加日",
+    "project": "プロジェクト",
+    "owner": "オーナー",
+    "members": "メンバー",
+    "tasks": "タスク",
+    "created": "作成日"
+  },
+  "user": {
+    "active": "有効",
+    "inactive": "無効",
+    "makeAdmin": "管理者にする",
+    "removeAdmin": "管理者を解除",
+    "deactivate": "無効にする",
+    "activate": "有効にする",
+    "deleteUser": "ユーザーを削除",
+    "yourAccount": "あなたのアカウントです"
+  },
+  "404": {
+    "title": "ページが見つかりません",
+    "description": "申し訳ありません。お探しのページは見つかりませんでした。",
+    "backToDashboard": "ダッシュボードに戻る"
+  },
+  "timeline": {
+    "tasks": "タスク",
+    "today": "今日"
+  },
+  "members": {
+    "title": "プロジェクトメンバー",
+    "inviteMember": "メンバーを招待",
+    "invite": "招待",
+    "removeConfirm": "このメンバーを削除しますか？"
+  },
+  "view": {
+    "board": "ボード",
+    "list": "リスト",
+    "timeline": "タイムライン",
+    "statuses": "ステータス",
+    "members": "メンバー"
+  }
+}

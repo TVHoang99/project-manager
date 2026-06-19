@@ -1,0 +1,172 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search...",
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No",
+    "actions": "Actions",
+    "viewAll": "View All",
+    "noData": "No data found",
+    "confirm": "Are you sure?"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "settings": "Settings",
+    "admin": "Admin",
+    "adminPanel": "Admin Panel",
+    "manageUsers": "Manage Users",
+    "manageProjects": "Manage Projects"
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "welcomeBack": "Welcome back",
+    "signInToAccount": "Sign in to your account",
+    "createAccount": "Create an account",
+    "getStarted": "Get started with Asana Clone",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signingIn": "Signing in...",
+    "creatingAccount": "Creating account..."
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {name}!",
+    "whatsHappening": "Here's what's happening with your projects",
+    "totalProjects": "Total Projects",
+    "tasksInProgress": "Tasks In Progress",
+    "completedTasks": "Completed Tasks",
+    "overdueTasks": "Overdue Tasks",
+    "recentProjects": "Recent Projects",
+    "noProjects": "No projects yet",
+    "getStartedHint": "Get started by creating your first project",
+    "createProject": "Create Project"
+  },
+  "projects": {
+    "title": "Projects",
+    "newProject": "New Project",
+    "createNew": "Create New Project",
+    "addNewHint": "Add a new project to organize your tasks",
+    "projectName": "Project Name",
+    "description": "Description",
+    "color": "Color",
+    "tasks": "{count} tasks",
+    "members": "{count} members"
+  },
+  "task": {
+    "title": "Title",
+    "description": "Description",
+    "status": "Status",
+    "priority": "Priority",
+    "dueDate": "Due Date",
+    "assignee": "Assignee",
+    "section": "Section",
+    "subtasks": "Subtasks",
+    "tags": "Tags",
+    "comments": "Comments",
+    "addSubtask": "Add a subtask...",
+    "addTag": "Add Tag",
+    "writeComment": "Write a comment...",
+    "overdue": "Overdue",
+    "unassigned": "Unassigned",
+    "details": "Task Details",
+    "attachments": "Attachments",
+    "uploadFiles": "Upload files",
+    "uploading": "Uploading...",
+    "addDescription": "Add a description...",
+    "createNewTag": "Create new tag",
+    "tagName": "Tag name",
+    "none": "None",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent",
+    "overdueDays": "Overdue {days} days",
+    "fileSizeError": "File \"{name}\" exceeds the maximum size of 10MB",
+    "notFound": "Task not found",
+    "backToProject": "Back to project"
+  },
+  "status": {
+    "todo": "Todo",
+    "inProgress": "In Progress",
+    "codeReview": "Code Review",
+    "testing": "Testing",
+    "done": "Done",
+    "manageStatuses": "Manage Statuses",
+    "addStatus": "Add Status",
+    "statusName": "Status name"
+  },
+  "board": {
+    "addTask": "Add task",
+    "addSection": "Add section"
+  },
+  "admin": {
+    "panel": "Admin Panel",
+    "manageHint": "Manage users, projects, and system settings",
+    "totalUsers": "Total Users",
+    "activeUsers": "Active Users",
+    "totalProjects": "Total Projects",
+    "totalTasks": "Total Tasks",
+    "recentUsers": "Recent Users",
+    "quickActions": "Quick Actions",
+    "rolesPermissions": "Roles & Permissions",
+    "manageUsersHint": "View, edit, and manage user accounts",
+    "manageProjectsHint": "View and manage all projects",
+    "rolesHint": "Manage user roles and access control",
+    "createUser": "Create New User",
+    "addUserHint": "Add a new user to the system"
+  },
+  "table": {
+    "user": "User",
+    "role": "Role",
+    "status": "Status",
+    "projects": "Projects",
+    "joined": "Joined",
+    "project": "Project",
+    "owner": "Owner",
+    "members": "Members",
+    "tasks": "Tasks",
+    "created": "Created"
+  },
+  "user": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "makeAdmin": "Make Admin",
+    "removeAdmin": "Remove Admin",
+    "deactivate": "Deactivate",
+    "activate": "Activate",
+    "deleteUser": "Delete User",
+    "yourAccount": "This is your account"
+  },
+  "404": {
+    "title": "Page not found",
+    "description": "Sorry, we couldn't find the page you're looking for.",
+    "backToDashboard": "Back to Dashboard"
+  },
+  "timeline": {
+    "tasks": "TASKS",
+    "today": "Today"
+  },
+  "members": {
+    "title": "Project Members",
+    "inviteMember": "Invite Member",
+    "invite": "Invite",
+    "removeConfirm": "Remove this member?"
+  },
+  "view": {
+    "board": "Board",
+    "list": "List",
+    "timeline": "Timeline",
+    "statuses": "Statuses",
+    "members": "Members"
+  }
+}
